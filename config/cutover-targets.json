@@ -1,0 +1,23 @@
+{
+  "frontdoor_host": "pqrs-prod-afd-endpoint.z01.azurefd.net",
+  "regions": {
+    "india": {
+      "vnet_cidr": "10.50.0.0/16",
+      "required_subnets": ["FrontendSubnet", "BackendSubnet", "DatabaseSubnet", "AzureBastionSubnet"],
+      "waf_mode": "Prevention",
+      "vpn_gateway_expected": true,
+      "storage_account_expected": true,
+      "key_vault_expected": true,
+      "allow_vm_public_ips": false
+    },
+    "usa": {
+      "vnet_cidr": "10.60.0.0/16",
+      "required_subnets": ["FrontendSubnet", "BackendSubnet", "DatabaseSubnet", "AzureBastionSubnet"],
+      "waf_mode": "Prevention",
+      "vpn_gateway_expected": false,
+      "storage_account_expected": false,
+      "key_vault_expected": true,
+      "allow_vm_public_ips": false
+    }
+  }
+}
